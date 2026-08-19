@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>¡Torneo Familiar! 🏆</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed header: scoreboard, only visible during the tournament -->
+  <header id="scoreboard" class="scoreboard hidden" aria-label="Marcador"></header>
+
+  <!-- Everything else is rendered dynamically into this root -->
+  <main id="screen-root" class="screen-root"></main>
+
+  <!-- Floating confetti / fx layer -->
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
